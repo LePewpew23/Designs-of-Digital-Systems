@@ -32,7 +32,8 @@ use IEEE.STD_LOGIC_1164.ALL;
 --use UNISIM.VComponents.all;
 
 entity full_adder is
---  Port ( );
+
+ Port ( );
 end full_adder;
 
 architecture Behavioral of full_adder is
