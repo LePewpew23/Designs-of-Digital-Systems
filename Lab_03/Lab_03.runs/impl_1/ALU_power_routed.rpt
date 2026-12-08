@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-| Date             : Wed Nov 25 05:29:25 2026
+| Date             : Wed Nov 25 23:01:08 2026
 | Host             : Accomplishments running 64-bit major release  (build 9200)
 | Command          : report_power -file ALU_power_routed.rpt -pb ALU_power_summary_routed.pb -rpx ALU_power_routed.rpx
 | Design           : ALU
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 10.684       |
+| Total On-Chip Power (W)  | 10.658       |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 10.480       |
-| Device Static (W)        | 0.205        |
+| Dynamic (W)              | 10.454       |
+| Device Static (W)        | 0.204        |
 | Effective TJA (C/W)      | 4.6          |
-| Max Ambient (C)          | 36.2         |
-| Junction Temperature (C) | 73.8         |
+| Max Ambient (C)          | 36.4         |
+| Junction Temperature (C) | 73.6         |
 | Confidence Level         | Low          |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
@@ -52,14 +52,14 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
-| Slice Logic    |     0.486 |      112 |       --- |             --- |
-|   LUT as Logic |     0.450 |       83 |     63400 |            0.13 |
+| Slice Logic    |     0.468 |      112 |       --- |             --- |
+|   LUT as Logic |     0.432 |       83 |     63400 |            0.13 |
 |   CARRY4       |     0.035 |        8 |     15850 |            0.05 |
 |   Others       |     0.000 |        4 |       --- |             --- |
-| Signals        |     0.548 |      121 |       --- |             --- |
+| Signals        |     0.540 |      121 |       --- |             --- |
 | I/O            |     9.446 |       22 |       210 |           10.48 |
-| Static Power   |     0.205 |          |           |                 |
-| Total          |    10.684 |          |           |                 |
+| Static Power   |     0.204 |          |           |                 |
+| Total          |    10.658 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -69,7 +69,7 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     1.198 |       1.097 |      0.101 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     1.172 |       1.072 |      0.101 |       NA    | Unspecified | NA         |
 | Vccaux    |       1.800 |     0.373 |       0.344 |      0.029 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     2.660 |       2.656 |      0.004 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -136,9 +136,9 @@ Table of Contents
 +------+-----------+
 | Name | Power (W) |
 +------+-----------+
-| ALU  |    10.480 |
-|   A1 |     0.067 |
-|   A2 |     0.731 |
+| ALU  |    10.454 |
+|   A1 |     0.058 |
+|   A2 |     0.709 |
 +------+-----------+
 
 

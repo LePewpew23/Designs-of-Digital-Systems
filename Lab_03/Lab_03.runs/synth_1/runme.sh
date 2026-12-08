@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='H:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.runs/synth_1'
+HD_PWD='H:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "H:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.runs/synth_1/ALU.tcl"
+  variable script "H:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.runs/synth_1/ALU.tcl"
   variable category "vivado_synth"
 }
 
@@ -56,35 +56,29 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
-set_param checkpoint.writeSynthRtdsInDcp 1
-set_param tcl.notrace 1
 set_param general.usePosixSpawnForFork 1
-set_param chipscope.maxJobs 4
-set_param synth.incrementalSynthesisCache C:/Users/thony/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-39636-Accomplishments/incrSyn
-set_msg_config -id {Common 17-41} -limit 10000000
-set_msg_config -id {Synth 8-256} -limit 10000
-set_msg_config -id {Synth 8-638} -limit 10000
+set_param xicom.use_bs_reader 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a100tcsg324-1
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
-set_property webtalk.parent_dir {H:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.cache/wt} [current_project]
-set_property parent.project_path {H:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.xpr} [current_project]
+set_property webtalk.parent_dir {H:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.cache/wt} [current_project]
+set_property parent.project_path {H:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.xpr} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property ip_output_repo {h:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.cache/ip} [current_project]
+set_property ip_output_repo {h:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.cache/ip} [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 set_property loop_count 3000 [current_fileset]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
-  {H:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.srcs/sources_1/new/Adder.vhd}
-  {H:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.srcs/sources_1/new/Logic_Unit.vhd}
-  {H:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.srcs/sources_1/new/Multiplier.vhd}
-  {H:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.srcs/sources_1/new/Shifter.vhd}
-  {H:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.srcs/sources_1/new/ALU.vhd}
+  {H:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.srcs/sources_1/new/Adder.vhd}
+  {H:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.srcs/sources_1/new/Logic_Unit.vhd}
+  {H:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.srcs/sources_1/new/Multiplier.vhd}
+  {H:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.srcs/sources_1/new/Shifter.vhd}
+  {H:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.srcs/sources_1/new/ALU.vhd}
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -95,8 +89,8 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc {{H:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.srcs/constrs_1/new/constrants.xdc}}
-set_property used_in_implementation false [get_files {{H:/Chrome Downloads/Designs-of-Digital-Systems-main/Lab_03/Lab_03.srcs/constrs_1/new/constrants.xdc}}]
+read_xdc {{H:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.srcs/constrs_1/new/constrants.xdc}}
+set_property used_in_implementation false [get_files {{H:/Chrome Downloads/Designs-of-Digital-Systems/Lab_03/Lab_03.srcs/constrs_1/new/constrants.xdc}}]
 
 set_param ips.enableIPCacheLiteLoad 1
 close [open __synthesis_is_running__ w]
